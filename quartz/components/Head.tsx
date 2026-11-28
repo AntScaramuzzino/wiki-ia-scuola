@@ -4,6 +4,9 @@ import { CSSResourceToStyleElement, JSResourceToScriptElement } from "../util/re
 import { googleFontHref, googleFontSubsetHref } from "../util/theme"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { unescapeHTML } from "../util/escape"
+
+// content/ viene risincronizzato dal wiki sorgente su Drive: la description della home vive qui per non essere sovrascritta.
+const HOME_DESCRIPTION = "Wiki sull'intelligenza artificiale nella scuola italiana: linee guida, normativa, concetti, glossario e notizie, spiegati e collegati tra loro per docenti e dirigenti."
 import { CustomOgImagesEmitterName } from "../plugins/emitters/ogImage"
 export default (() => {
   const Head: QuartzComponent = ({
@@ -18,6 +21,7 @@ export default (() => {
     const description =
       fileData.frontmatter?.socialDescription ??
       fileData.frontmatter?.description ??
+      (fileData.slug === "index" ? HOME_DESCRIPTION : undefined) ??
       unescapeHTML(fileData.description?.trim() ?? i18n(cfg.locale).propertyDefaults.description)
 
     const { css, js, additionalHead } = externalResources
