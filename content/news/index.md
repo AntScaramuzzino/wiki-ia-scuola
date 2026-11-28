@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-11-28|28 novembre 2026]] — Los Angeles blocca le AI Overview di Google a scuola; Taiwan: proposto divieto di IA generalista alle primarie; rapporto Cambridge: più voce ai docenti
 - [[news/2026-11-27|27 novembre 2026]] — D.M. 214: IA nei programmi dei concorsi docenti; rapporto OpenAI sulle scuole europee; Australia verso il «digital detox»
 - [[news/2026-11-26|26 novembre 2026]] — CNDDU chiede uno standard nazionale dopo il parere del Garante; New York: audizione e moratoria K-8; bozza IA a Montgomery County
 - [[news/2026-11-19|19 novembre 2026]] — Commissione UE: guida sull'alfabetizzazione all'IA e certificato pilota; parte «Intelligentemente Artificiali»; master Unimol; Rapporto Scuola-Azienda
