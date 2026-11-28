@@ -1,5 +1,6 @@
 ---
 title: "Indice del wiki"
+description: "Wiki sull'intelligenza artificiale nella scuola italiana: linee guida, normativa, concetti, glossario e notizie, spiegati e collegati tra loro per docenti e dirigenti."
 type: index
 updated: 2026-08-08
 total_sources: 4

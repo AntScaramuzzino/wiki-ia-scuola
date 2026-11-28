@@ -9,7 +9,7 @@ import * as Plugin from "./quartz/plugins"
 const config: QuartzConfig = {
   configuration: {
     pageTitle: "IA nella scuola — Wiki",
-    pageTitleSuffix: "",
+    pageTitleSuffix: " · Wiki IA nella scuola",
     enableSPA: true,
     enablePopovers: true,
     analytics: {
