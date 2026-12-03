@@ -11,7 +11,7 @@ sources: ["Decreto del Ministro dell'istruzione e del merito 6 novembre 2026, n.
 **Origine**: testo del decreto (17 pagine) e dell'Allegato tecnico (33 pagine) pubblicati su mim.gov.it, letti direttamente il 3 dicembre 2026. [Decreto](https://www.mim.gov.it/documents/20182/10323380/Decreto+Ministeriale+n.+215+del+6+novembre+2026..pdf) · [Allegato tecnico](https://www.mim.gov.it/documents/20182/10323380/Allegato+Tecnico+al+Decreto+Ministeriale+n.+215+del+6+novembre+2026.pdf)
 
 ## Sommario
-È il decreto previsto dall'art. 10, comma 3, del DM 166/2025 ([[source/linee-guida-mim-dm166-2025|Linee Guida MIM per l'IA a scuola (DM 166/2025)]]): dà alle scuole le «prime indicazioni operative» sull'uso di soluzioni di IA nella didattica. La novità vincolante è una: gli studenti accedono ai sistemi di IA, in particolare generativa, con **utenze pseudonimizzate** create dalla scuola. L'Allegato tecnico, parte integrante del decreto, descrive l'architettura a due domini, i compiti del dirigente, le regole per i docenti, i requisiti per i fornitori e i modelli operativi. Il [[entity/garante-privacy|Garante per la protezione dei dati personali]] ha dato parere favorevole con il provvedimento n. 787 del 22 ottobre 2026. Entra in vigore il giorno successivo alla pubblicazione sul sito del MIM (art. 8): secondo la stampa di settore, pubblicazione il 1° dicembre e vigore dal 2 dicembre 2026. Non è il decreto sulla formazione previsto dall'art. 38 del [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]], che resta atteso entro il 21 gennaio 2027.
+È il decreto previsto dall'art. 10, comma 3, del DM 166/2025 ([[source/linee-guida-mim-dm166-2025|Linee Guida MIM per l'IA a scuola (DM 166/2025)]]): dà alle scuole le «prime indicazioni operative» sull'uso di soluzioni di IA nella didattica. La novità vincolante è una: gli studenti accedono ai sistemi di IA, in particolare generativa, con **utenze pseudonimizzate** create dalla scuola. L'Allegato tecnico, parte integrante del decreto, descrive l'architettura a due domini, i compiti del dirigente, le regole per i docenti, i requisiti per i fornitori e i modelli operativi. Il [[entity/garante-privacy|Garante per la protezione dei dati personali]] ha dato parere favorevole con il provvedimento n. 787 del 20 ottobre 2026 ([[source/garante-parere-787-2026-ia-scuola|Garante privacy — parere n. 787/2026 sullo schema del DM sull'IA a scuola]]); le premesse del decreto lo datano 22 ottobre. Entra in vigore il giorno successivo alla pubblicazione sul sito del MIM (art. 8): secondo la stampa di settore, pubblicazione il 1° dicembre e vigore dal 2 dicembre 2026. Non è il decreto sulla formazione previsto dall'art. 38 del [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]], che resta atteso entro il 21 gennaio 2027.
 
 ## Punti chiave
 Letti sul testo. Tra parentesi l'articolo del decreto o il paragrafo dell'Allegato.
@@ -48,7 +48,7 @@ Letti sul testo. Tra parentesi l'articolo del decreto o il paragrafo dell'Allega
 
 ## Entità menzionate
 [[entity/mim|Ministero dell'Istruzione e del Merito (MIM)]] — autore del decreto; può attivare progetti pilota (art. 7, c. 1)
-[[entity/garante-privacy|Garante per la protezione dei dati personali]] — parere favorevole n. 787 del 22 ottobre 2026
+[[entity/garante-privacy|Garante per la protezione dei dati personali]] — parere favorevole n. 787 del 20 ottobre 2026
 [[entity/agid|Agenzia per l'Italia Digitale (AgID)]] — Linee guida richiamate nella versione in consultazione
 [[entity/acn|ACN — Agenzia per la Cybersicurezza Nazionale]] — misure di cifratura e qualificazione dei servizi cloud
 
@@ -81,7 +81,8 @@ Letti sul testo. Tra parentesi l'articolo del decreto o il paragrafo dell'Allega
 - **Rinvio errato.** L'Allegato (§ 1) attribuisce le utenze pseudonimizzate all'«articolo 6, comma 6»: è il comma 10.
 - **Rilevatori di plagio.** L'Allegato li classifica a basso rischio; nel wiki [[concept/valutazione-integrita-accademica|Valutazione e integrità accademica]] ne registra l'inaffidabilità e il contrasto con i regolamenti d'istituto. Basso rischio per l'AI Act non significa uso consigliato.
 - **Rispetto al parere del Garante.** Le tre richieste al Ministero registrate in [[source/vargiu-svr-122-26-parere-garante-ia-scuola|SVR 122/26 — Il parere del Garante sull'IA a scuola (provv. 787/2026)]] (supporto, standard e servizi-tipo, assistenza) non trovano risposta nel testo: l'art. 7 prevede solo progetti pilota facoltativi.
-- **Data del parere.** Il decreto indica 22 ottobre 2026; le pagine del wiki riportavano 20 ottobre.
+- **Data del parere.** Le premesse del decreto indicano 22 ottobre 2026; il provvedimento del Garante è del 20 ottobre 2026 ([[source/garante-parere-787-2026-ia-scuola|Garante privacy — parere n. 787/2026 sullo schema del DM sull'IA a scuola]]).
+- **Osservazioni del Garante senza risposta.** Il parere chiedeva al Ministero supporto alle scuole, standard e servizi-tipo per i fornitori, un servizio di assistenza: il decreto prevede solo progetti pilota facoltativi (art. 7, c. 1).
 
 ## Domande aperte
 - Quali fornitori di registro elettronico offrono già la tabella di transcodifica, e a quali costi?

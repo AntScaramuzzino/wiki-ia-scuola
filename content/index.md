@@ -1,18 +1,18 @@
 ---
 title: "Indice del wiki"
 type: index
-updated: 2026-08-08
+updated: 2026-12-03
 total_sources: 4
-total_pages: 163
+total_pages: 165
 ---
 
-Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 163 pagine.
+Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 165 pagine.
 
 Catalogo dell'intero wiki. Leggi questo file prima di qualsiasi query.
 
 Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki con LLM) e **IA nella scuola** (didattica, policy, strumenti, etica; Italia + internazionale).
 
-## Fonti — 87
+## Fonti — 88
 
 | Pagina | Sommario | Data |
 |--------|----------|------|
@@ -29,6 +29,7 @@ Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki co
 | [[source/digcomp-3-0|DigComp 3.0 — Quadro europeo delle competenze digitali (2025)]] | DigComp 3.0 (2025) è il quadro europeo trasversale delle competenze digitali per tutti i cittad… | 2026-06-21 |
 | [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]] | È il decreto che attua le deleghe della legge-132-2025: adegua l'ordinamento italiano all'ai-ac… | 2026-11-16 |
 | [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]] | Decreto MIM del 6 novembre 2026, in vigore dal 2 dicembre: utenze pseudonimizzate per gli studenti, architettura a due domini, fascicolo del dirigente… | 2026-12-03 |
+| [[source/garante-parere-787-2026-ia-scuola|Garante privacy — parere n. 787/2026 sullo schema del DM sull'IA a scuola]] | Parere favorevole del Garante (20 ottobre 2026) sullo schema del DM 215/2026, con tre osservazioni al Ministero: supporto alle scuole, standard per i fornitori, servizio di assistenza… | 2026-12-03 |
 | [[source/dm-219-2025-snodi-formativi|DM 219/2025 — Avviso snodi formativi IA (PNRR)]] | Il Decreto del Ministro dell'istruzione e del merito 11 novembre 2025, n. 219 pubblica l'Avviso… | 2026-06-21 |
 | [[source/ec-edh-explainable-ai-in-education-fostering-human-over|EC/EDEH — Explainable AI in education: Fostering human oversight and shared responsibility (2025)]] | Report 2025 dello squad dello European Digital Education Hub (EDEH) sull'IA spiegabile (Explain… | 2026-06-21 |
 | [[source/epistemia-2-0-baranzini-2026|Epistemia 2.0: l'illusione di sapere perché una risposta «suona» giusta (2026)]] | Articolo divulgativo che introduce il termine «Epistemia»: l'illusione di sapere prodotta dal f… | 2026-08-08 |
@@ -180,7 +181,7 @@ Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki co
 | [[concept/valutazione-integrita-accademica|Valutazione e integrità accademica]] | Insieme delle questioni che l'IA generativa pone al rapporto tra valutazione e onestà intellett… |
 | [[concept/wiki-persistente|Wiki Persistente]] | Un wiki persistente è una raccolta strutturata di file markdown interlinkati che un LLM costrui… |
 
-## Analisi — 10
+## Analisi — 11
 
 | Pagina | Domanda | Data |
 |--------|---------|------|
@@ -194,3 +195,4 @@ Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki co
 | [[analyses/2026-11-16-checklist-ia-scuole|IA a scuola: checklist di controllo in 55 punti]] | Che cosa deve controllare una scuola statale per capire a che punto è con le regole sull'IA, e … | 2026-11-16 |
 | [[analyses/2026-11-16-griglia-omnibus-dlgs-179|Omnibus IA e D.Lgs. 179/2026: griglia per aggiornare i documenti della scuola]] | Quali affermazioni contenute in regolamenti, PTOF, informative, piani di formazione e materiali… | 2026-11-16 |
 | [[analyses/2026-11-16-linee-guida-agid-lette-dalla-scuola|Le Linee guida AgID sull'IA lette dalla scuola]] | Che cosa chiedono davvero alle scuole statali le Linee guida AgID per l'adozione dell'IA nella … | 2026-11-16 |
+| [[analyses/2026-12-03-fonti-citate-dm-215-parere-787|Le fonti citate dal DM 215/2026 e dal parere 787/2026: che cosa il wiki ha e che cosa manca]] | Quali documenti citano il DM 215/2026, il suo Allegato tecnico e il parere 787/2026, quali sono già nel wiki, quali scaricati e quali da acquisire? | 2026-12-03 |
