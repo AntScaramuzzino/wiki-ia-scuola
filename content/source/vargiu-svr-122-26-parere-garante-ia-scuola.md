@@ -3,7 +3,7 @@ title: "SVR 122/26 — Il parere del Garante sull'IA a scuola (provv. 787/2026)"
 type: source
 tags: [normativa, privacy, governance-scolastica, politiche, ai]
 created: 2026-11-16
-updated: 2026-11-16
+updated: 2026-12-03
 sources: ["Vargiu Scuola, nota SVR 122/2026, Assemini, 15 novembre 2026", "Garante per la protezione dei dati personali, provvedimento n. 787 del 20 ottobre 2026 (newsletter del 12 novembre 2026)"]
 ---
 
@@ -58,3 +58,7 @@ La novità normativa più rilevante entrata nel corpus da agosto 2026. Il **Gara
 - Chi costruisce in concreto l'architettura a due domini? Il fornitore del registro elettronico ha interesse e competenza per farlo?
 - Il Ministero darà seguito alle tre osservazioni del Garante, e in quali tempi?
 - Che cosa accade alle scuole che hanno già deliberato l'uso autonomo degli studenti, nel periodo fra il parere e l'adozione del decreto?
+
+## Aggiornamento — 3 dicembre 2026
+
+> **Il decreto è stato adottato.** È il DM 6 novembre 2026, n. 215, in vigore dal 2 dicembre 2026: vedi [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]]. Il testo conferma quanto la nota anticipava sullo schema. Il decreto data il parere del Garante al 22 ottobre 2026, non al 20. Le tre osservazioni del Garante al Ministero non trovano risposta nel testo adottato.

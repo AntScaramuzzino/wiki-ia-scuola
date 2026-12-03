@@ -3,7 +3,7 @@ title: "Linee Guida MIM per l'IA a scuola (DM 166/2025)"
 type: source
 tags: [ai, politiche, normativa, educazione, governance-scolastica, ai-formazione]
 created: 2026-06-21
-updated: 2026-11-16
+updated: 2026-12-03
 sources: ["Decreto Ministeriale n. 166 del 9 agosto 2025", "Linee guida per l'introduzione dell'IA nelle Istituzioni scolastiche (Versione 1.0)"]
 ---
 
@@ -51,3 +51,7 @@ Nessuna rilevata. Le linee guida anticipano e si armonizzano con [[source/ai-act
 > **Regime transitorio.** Il [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]] (art. 38) prevede un decreto del MIM, entro il 21 gennaio 2027, su criteri e modalità della formazione dei docenti sull'IA e sugli interventi di alfabetizzazione per gli studenti. Fino ad allora queste Linee guida «continuano ad applicarsi» (c. 4). Resta ferma l'autonomia delle scuole nell'adozione e gestione delle piattaforme (c. 5).
 >
 > Accanto a queste Linee guida, dal 9 novembre 2026 le scuole statali rientrano anche nelle [[source/linee-guida-agid-ia-pa-2026|Linee Guida AgID per l'adozione di IA nella PA — versione definitiva (det. 169/2026)]], che guardano alla scuola come amministrazione.
+
+## Aggiornamento — 3 dicembre 2026
+
+> **Attuato l'art. 10, comma 3.** Il DM 6 novembre 2026, n. 215, in vigore dal 2 dicembre 2026, dà le prime indicazioni operative e introduce le utenze pseudonimizzate per gli studenti: vedi [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]]. Le Linee guida restano il riferimento: il nuovo decreto le richiama (par. 3.2 e 3.3) e non le sostituisce. Resta atteso, entro il 21 gennaio 2027, il decreto sulla formazione previsto dall'art. 38 del D.Lgs. 179/2026.

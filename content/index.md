@@ -3,16 +3,16 @@ title: "Indice del wiki"
 type: index
 updated: 2026-08-08
 total_sources: 4
-total_pages: 162
+total_pages: 163
 ---
 
-Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 162 pagine.
+Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 163 pagine.
 
 Catalogo dell'intero wiki. Leggi questo file prima di qualsiasi query.
 
 Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki con LLM) e **IA nella scuola** (didattica, policy, strumenti, etica; Italia + internazionale).
 
-## Fonti — 86
+## Fonti — 87
 
 | Pagina | Sommario | Data |
 |--------|----------|------|
@@ -28,6 +28,7 @@ Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki co
 | [[source/convegno-anp-2025|Convegno ANP 2025 — VIII edizione (webinar)]] | Trascrizione dell'ottava edizione del convegno nazionale ANP (Associazione Nazionale Presidi/di… | 2026-06-21 |
 | [[source/digcomp-3-0|DigComp 3.0 — Quadro europeo delle competenze digitali (2025)]] | DigComp 3.0 (2025) è il quadro europeo trasversale delle competenze digitali per tutti i cittad… | 2026-06-21 |
 | [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]] | È il decreto che attua le deleghe della legge-132-2025: adegua l'ordinamento italiano all'ai-ac… | 2026-11-16 |
+| [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]] | Decreto MIM del 6 novembre 2026, in vigore dal 2 dicembre: utenze pseudonimizzate per gli studenti, architettura a due domini, fascicolo del dirigente… | 2026-12-03 |
 | [[source/dm-219-2025-snodi-formativi|DM 219/2025 — Avviso snodi formativi IA (PNRR)]] | Il Decreto del Ministro dell'istruzione e del merito 11 novembre 2025, n. 219 pubblica l'Avviso… | 2026-06-21 |
 | [[source/ec-edh-explainable-ai-in-education-fostering-human-over|EC/EDEH — Explainable AI in education: Fostering human oversight and shared responsibility (2025)]] | Report 2025 dello squad dello European Digital Education Hub (EDEH) sull'IA spiegabile (Explain… | 2026-06-21 |
 | [[source/epistemia-2-0-baranzini-2026|Epistemia 2.0: l'illusione di sapere perché una risposta «suona» giusta (2026)]] | Articolo divulgativo che introduce il termine «Epistemia»: l'illusione di sapere prodotta dal f… | 2026-08-08 |
