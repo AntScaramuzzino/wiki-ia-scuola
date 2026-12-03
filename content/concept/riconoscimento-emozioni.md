@@ -35,3 +35,7 @@ Una fonte del wiki solleva un nodo di confine non risolto: **come si concilia il
 
 ## Fonti
 [[source/ai-act-ue|AI Act — Regolamento (UE) 2024/1689]], [[source/linee-guida-mim-dm166-2025|Linee Guida MIM per l'IA a scuola (DM 166/2025)]], [[source/ai-act-digital-omnibus-2026|AI Act e Digital Omnibus: applicazione e rinvii (agosto 2026)]], [[source/scuola-ok-del-garante-alle-linee-guida-del-mim-per-l-ia|Scuola: ok del Garante alle Linee guida del MIM per l'IA negli istituti (news)]], [[source/valutazione-d-impatto-dell-intelligenza-artificiale-agi|AgID — Valutazione d'impatto dell'Intelligenza Artificiale (AIIA), v1.0 2025]], [[source/ia-school|IA@School — Quadro normativo e strategico (EFT Calabria)]]
+
+## Aggiornamento — 3 dicembre 2026 (fonti europee)
+
+> Gli orientamenti della Commissione del 4 febbraio 2025 ([[source/commissione-ue-orientamenti-pratiche-vietate-2025|Commissione UE — Orientamenti sulle pratiche di IA vietate (4 febbraio 2025)]]) precisano il divieto. Riguarda le emozioni dedotte da **dati biometrici**: volto, voce, gesti, battitura, sguardo. L'analisi del sentimento di un testo scritto non vi rientra. «Benessere», «attenzione» e «motivazione» non sono motivi medici o di sicurezza. Dove non è vietato, il riconoscimento delle emozioni è ad alto rischio. L'Allegato del DM 215/2026 esclude comunque dai prompt le richieste di dedurre le emozioni degli studenti.

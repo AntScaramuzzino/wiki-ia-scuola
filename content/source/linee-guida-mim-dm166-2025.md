@@ -55,3 +55,5 @@ Nessuna rilevata. Le linee guida anticipano e si armonizzano con [[source/ai-act
 ## Aggiornamento — 3 dicembre 2026
 
 > **Attuato l'art. 10, comma 3.** Il DM 6 novembre 2026, n. 215, in vigore dal 2 dicembre 2026, dà le prime indicazioni operative e introduce le utenze pseudonimizzate per gli studenti: vedi [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]]. Le Linee guida restano il riferimento: il nuovo decreto le richiama (par. 3.2 e 3.3) e non le sostituisce. Resta atteso, entro il 21 gennaio 2027, il decreto sulla formazione previsto dall'art. 38 del D.Lgs. 179/2026.
+
+> **Parere del Garante.** Il testo del parere n. 454 del 4 agosto 2025 sullo schema di questo decreto è in [[source/garante-parere-454-2025-linee-guida-ia-scuola|Garante privacy — parere n. 454/2025 sul DM 166/2025 e sulle Linee guida MIM per l'IA]].

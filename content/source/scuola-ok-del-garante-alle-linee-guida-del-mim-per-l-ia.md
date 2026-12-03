@@ -32,3 +32,5 @@ Conferma/commento giornalistico di [[source/linee-guida-mim-dm166-2025|Linee Gui
 
 ## Domande aperte
 - Quali osservazioni specifiche del Garante sono state recepite nello schema finale?
+
+> **Testo del parere.** Il provvedimento n. 454 del 4 agosto 2025 è ora nel wiki: [[source/garante-parere-454-2025-linee-guida-ia-scuola|Garante privacy — parere n. 454/2025 sul DM 166/2025 e sulle Linee guida MIM per l'IA]].

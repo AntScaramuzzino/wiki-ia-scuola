@@ -3,16 +3,16 @@ title: "Indice del wiki"
 type: index
 updated: 2026-12-03
 total_sources: 4
-total_pages: 165
+total_pages: 170
 ---
 
-Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 165 pagine.
+Aggiornato: 2026-08-08 — corpus principale: notebook NotebookLM «Linee Guida sull'IA a Scuola» (70 fonti in `raw/`) + glossario (126 voci) + rassegna news. 170 pagine.
 
 Catalogo dell'intero wiki. Leggi questo file prima di qualsiasi query.
 
 Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki con LLM) e **IA nella scuola** (didattica, policy, strumenti, etica; Italia + internazionale).
 
-## Fonti — 88
+## Fonti — 93
 
 | Pagina | Sommario | Data |
 |--------|----------|------|
@@ -30,6 +30,11 @@ Il wiki ha due cluster: **Meta — second brain** (come si costruisce un wiki co
 | [[source/dlgs-179-2026|D.Lgs. 179/2026 — adeguamento all'AI Act, autorità nazionali e IA nella formazione]] | È il decreto che attua le deleghe della legge-132-2025: adegua l'ordinamento italiano all'ai-ac… | 2026-11-16 |
 | [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]] | Decreto MIM del 6 novembre 2026, in vigore dal 2 dicembre: utenze pseudonimizzate per gli studenti, architettura a due domini, fascicolo del dirigente… | 2026-12-03 |
 | [[source/garante-parere-787-2026-ia-scuola|Garante privacy — parere n. 787/2026 sullo schema del DM sull'IA a scuola]] | Parere favorevole del Garante (20 ottobre 2026) sullo schema del DM 215/2026, con tre osservazioni al Ministero: supporto alle scuole, standard per i fornitori, servizio di assistenza… | 2026-12-03 |
+| [[source/agid-bozza-linee-guida-procurement-ia-2026|AgID — bozza di Linee guida per il procurement di IA nella PA (2026)]] | Bozza AgID su come una PA acquista sistemi di IA: principi, trasparenza e responsabilità, prevenzione del lock-in, atti di gara. Richiamata dall'Allegato del DM 215/2026; non vincolante… | 2026-12-03 |
+| [[source/commissione-ue-bozza-orientamenti-alto-rischio-2026|Commissione UE — bozza di orientamenti sulla classificazione dei sistemi ad alto rischio (2026)]] | Bozza della Commissione su quando un sistema di IA è ad alto rischio, con esempi per la scuola: voti e valutazione sommativa, ammissioni, livello di istruzione, sorveglianza delle prove… | 2026-12-03 |
+| [[source/commissione-ue-orientamenti-pratiche-vietate-2025|Commissione UE — Orientamenti sulle pratiche di IA vietate (4 febbraio 2025)]] | Orientamenti della Commissione sui divieti dell'art. 5 dell'AI Act; letta la parte sul riconoscimento delle emozioni a scuola e al lavoro, con esempi ed eccezioni… | 2026-12-03 |
+| [[source/edpb-linee-guida-01-2025-pseudonimizzazione|EDPB — Linee guida 01/2025 sulla pseudonimizzazione]] | Linee guida dei garanti europei sulla pseudonimizzazione (versione in consultazione): il dato resta personale, dominio di pseudonimizzazione, procedura… | 2026-12-03 |
+| [[source/garante-parere-454-2025-linee-guida-ia-scuola|Garante privacy — parere n. 454/2025 sul DM 166/2025 e sulle Linee guida MIM per l'IA]] | Testo del parere favorevole del Garante (4 agosto 2025) sul DM 166/2025 e sulle Linee guida MIM: sette punti nati dal confronto con l'Ufficio, tra cui prompt non conservati e dati sintetici… | 2026-12-03 |
 | [[source/dm-219-2025-snodi-formativi|DM 219/2025 — Avviso snodi formativi IA (PNRR)]] | Il Decreto del Ministro dell'istruzione e del merito 11 novembre 2025, n. 219 pubblica l'Avviso… | 2026-06-21 |
 | [[source/ec-edh-explainable-ai-in-education-fostering-human-over|EC/EDEH — Explainable AI in education: Fostering human oversight and shared responsibility (2025)]] | Report 2025 dello squad dello European Digital Education Hub (EDEH) sull'IA spiegabile (Explain… | 2026-06-21 |
 | [[source/epistemia-2-0-baranzini-2026|Epistemia 2.0: l'illusione di sapere perché una risposta «suona» giusta (2026)]] | Articolo divulgativo che introduce il termine «Epistemia»: l'illusione di sapere prodotta dal f… | 2026-08-08 |

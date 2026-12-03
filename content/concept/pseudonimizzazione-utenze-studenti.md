@@ -48,3 +48,7 @@ La **coincidenza dei due ruoli in capo al medesimo soggetto** è ammessa dal par
 
 ## Fonti
 [[source/dm-215-2026-ia-contesto-scolastico|DM 215/2026 — prime indicazioni operative sull'IA a scuola e utenze pseudonimizzate]], [[source/vargiu-svr-122-26-parere-garante-ia-scuola|SVR 122/26 — Il parere del Garante sull'IA a scuola (provv. 787/2026)]], [[source/linee-guida-mim-dm166-2025|Linee Guida MIM per l'IA a scuola (DM 166/2025)]]
+
+## Aggiornamento — 3 dicembre 2026 (fonti europee)
+
+> Fonti ora nel wiki: [[source/edpb-linee-guida-01-2025-pseudonimizzazione|EDPB — Linee guida 01/2025 sulla pseudonimizzazione]] (il dato pseudonimizzato resta personale; il «dominio» va isolato dalle informazioni aggiuntive; da sola la misura di norma non basta) e [[source/garante-parere-454-2025-linee-guida-ia-scuola|Garante privacy — parere n. 454/2025 sul DM 166/2025 e sulle Linee guida MIM per l'IA]] (configurazioni che impediscano conservazione dei prompt, profilazione e tracciamento). La sentenza della Corte di giustizia C-413/23 P è in `raw/papers/`, non ancora ingerita: per la scuola, che è titolare, i dati restano personali.

@@ -50,3 +50,7 @@ Il dibattito centrale oppone il **divieto** dell'IA alla sua **integrazione crit
 > **Una deroga da comunicare ai docenti curricolari**: gli studenti con PEI o PDP possono impiegare funzioni di IA a fini compensativi, anche generative ove il piano lo preveda, **senza obbligo di dichiarazione d'uso**. L'informazione non va nella comunicazione alla classe, per evitare stigmatizzazione, ma deve raggiungere i docenti di disciplina e non i soli docenti di sostegno: «è il docente della disciplina a ricevere l'elaborato, e se ignora che quell'impiego è ammesso tratterà come inadempienza ciò che il piano ha autorizzato».
 >
 > Vedi [[source/vargiu-svr-95-26-comunicazione-studenti-famiglie|SVR 95/26 — La comunicazione a studenti e famiglie: dall'informativa al Patto educativo]] e [[source/vargiu-svr-93-26-regolamento-ia|SVR 93/26 — Il Regolamento per l'uso degli strumenti di IA]].
+
+## Aggiornamento — 3 dicembre 2026 (fonti europee)
+
+> Secondo la bozza di orientamenti della Commissione sull'alto rischio ([[source/commissione-ue-bozza-orientamenti-alto-rischio-2026|Commissione UE — bozza di orientamenti sulla classificazione dei sistemi ad alto rischio (2026)]]), il controllo antiplagio di compiti ed elaborati già consegnati **non** è ad alto rischio; la sorveglianza durante le prove sì. Uno strumento che propone voti per verifiche che contano nel giudizio finale è ad alto rischio. La classificazione non dice nulla sull'affidabilità dei rilevatori: le riserve di questa pagina restano.
