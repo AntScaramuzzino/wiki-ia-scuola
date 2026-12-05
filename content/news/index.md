@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-12-05|5 dicembre 2026]] — 300 milioni per formazione e prevenzione IA (Frassinetti); Portogallo e Canberra sulle regole IA; Google sotto pressione nelle scuole USA; studi Cambridge sui tutor IA
 - [[news/2026-12-03|3 dicembre 2026]] — In vigore il D.M. 215 sull'IA a scuola; AI Act: marcatura dei contenuti IA dal 2 dicembre; ANP chiede proroga snodi formativi PNRR
 - [[news/2026-11-28|28 novembre 2026]] — Los Angeles blocca le AI Overview di Google a scuola; Taiwan: proposto divieto di IA generalista alle primarie; rapporto Cambridge: più voce ai docenti
 - [[news/2026-11-27|27 novembre 2026]] — D.M. 214: IA nei programmi dei concorsi docenti; rapporto OpenAI sulle scuole europee; Australia verso il «digital detox»
