@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-12-11|11 dicembre 2026]] — DM 215 in vigore dal 2 dicembre; Maryland: linee guida su IA e schermi; 50 organizzazioni scrivono a Google sull'IA nelle scuole K-12
 - [[news/2026-12-09|9 dicembre 2026]] — DM 215: vietato inferire le emozioni degli studenti; moratoria IA chiesta in Massachusetts; causa a Google su Gemini; Los Angeles blocca le AI Overview
 - [[news/2026-12-06|6 dicembre 2026]] — Cina: quadro nazionale di alfabetizzazione all'IA; Microsoft e le garanzie per le scuole K-12; rapporto AAUP; Virginia: solo 31% dei distretti pronto
 - [[news/2026-12-05|5 dicembre 2026]] — 300 milioni per formazione e prevenzione IA (Frassinetti); Portogallo e Canberra sulle regole IA; Google sotto pressione nelle scuole USA; studi Cambridge sui tutor IA
