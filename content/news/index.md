@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-12-16|16 dicembre 2026]] — Garante privacy: vademecum scuola aggiornato con l'IA; Harvard lancia Compass Collaborative; studio in Turchia su docenti con chatbot e motivazione
 - [[news/2026-12-14|14 dicembre 2026]] — Studio Chicago Booth su strumenti IA per docenti; New York: il sondaggio dietro il divieto; convegno UCIIM Lombardia
 - [[news/2026-12-11|11 dicembre 2026]] — DM 215 in vigore dal 2 dicembre; Maryland: linee guida su IA e schermi; 50 organizzazioni scrivono a Google sull'IA nelle scuole K-12
 - [[news/2026-12-09|9 dicembre 2026]] — DM 215: vietato inferire le emozioni degli studenti; moratoria IA chiesta in Massachusetts; causa a Google su Gemini; Los Angeles blocca le AI Overview
