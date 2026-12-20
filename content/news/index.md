@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-12-20|20 dicembre 2026]] — Studio NBER su IA per i docenti e test; RAND: studenti e pensiero analitico; il saggio «Pensare a mano»
 - [[news/2026-12-19|19 dicembre 2026]] — ANP chiede al MIM una regia sul DM 215; Google: Ricerca senza IA per le scuole; Boston limita l'IA sugli account studenti
 - [[news/2026-12-16|16 dicembre 2026]] — Garante privacy: vademecum scuola aggiornato con l'IA; Harvard lancia Compass Collaborative; studio in Turchia su docenti con chatbot e motivazione
 - [[news/2026-12-14|14 dicembre 2026]] — Studio Chicago Booth su strumenti IA per docenti; New York: il sondaggio dietro il divieto; convegno UCIIM Lombardia
