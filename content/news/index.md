@@ -15,6 +15,7 @@ Ogni voce riporta **fonte, data e link all'originale** con una sintesi di poche 
 
 ## Edizioni
 
+- [[news/2026-12-23|23 dicembre 2026]] — PISA 2025 e uso dell'IA; scuole USA che insegnano a mettere in discussione l'IA; tutor IA in Andhra Pradesh
 - [[news/2026-12-22|22 dicembre 2026]] — New York: studenti e policy sull'IA; California, formazione docenti «lotteria»; Save the Children/Ipsos sull'uso dell'IA
 - [[news/2026-12-21|21 dicembre 2026]] — Springfield: sindacato chiede moratoria biennale sull'IA; AI Act e etichettatura nelle scuole; report NYU su New York
 - [[news/2026-12-20|20 dicembre 2026]] — Studio NBER su IA per i docenti e test; RAND: studenti e pensiero analitico; il saggio «Pensare a mano»
